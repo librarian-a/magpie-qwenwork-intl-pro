@@ -1,0 +1,35 @@
+{
+  "name": "magpie-qwenwork-intl-pro",
+  "version": "1.0.0",
+  "description": "QwenWork Intl (qwenwork.ai) full-model provider for Magpie: official browser/PAT login, live chat-modes-v2 catalog and MaaS direct chat.",
+  "type": "module",
+  "main": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "lib.mjs",
+    "icon.svg"
+  ],
+  "keywords": [
+    "magpie",
+    "magpie-plugin",
+    "qwenwork",
+    "qwenwork-intl"
+  ],
+  "license": "MIT",
+  "engines": {
+    "magpie": ">=0.1.3200",
+    "node": ">=20.11"
+  },
+  "scripts": {
+    "check": "node --check index.mjs && node --check lib.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "magpie": {
+    "name": "QwenWork 国际版",
+    "summary": {
+      "en": "QwenWork International (qwenwork.ai) with full live chat-modes-v2 model catalog (named models + tiers), official device sign-in / PAT and MaaS direct chat.",
+      "zh": "千问办公国际版（qwenwork.ai）全模型接入：动态拉取 chat-modes 指定模型与档位，官方浏览器设备码授权 / PAT 登录，MaaS 直连对话与积分显示。"
+    },
+    "icon": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%234F46EF%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%237C52EC%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%2258%22%20height%3D%2258%22%20rx%3D%2216%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%2228%22%20cy%3D%2231%22%20r%3D%2214%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%227%22%2F%3E%3Cpath%20d%3D%22M32%2032h12l8%2012h-10L32%2032z%22%20fill%3D%22%23fff%22%2F%3E%3Cpath%20d%3D%22M48%2012l2%205%205%202-5%202-2%205-2-5-5-2%205-2z%22%20fill%3D%22%23E0E7FF%22%2F%3E%3C%2Fsvg%3E"
+  }
+}
